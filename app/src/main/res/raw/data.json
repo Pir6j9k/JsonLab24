@@ -1,0 +1,38 @@
+{
+  "sessions": [
+    {
+      "id": 1,
+      "film": "Дюна",
+      "ticketPrice": 450,
+      "is3d": true,
+      "hall": {
+        "number": 1,
+        "seats": 120
+      },
+      "times": ["12:00", "18:30"]
+    },
+    {
+      "id": 2,
+      "film": "Холоп",
+      "ticketPrice": 350,
+      "is3d": false,
+      "hall": {
+        "number": 3,
+        "seats": 80
+      },
+      "times": ["10:15", "14:00", "20:45"]
+    },
+    {
+      "id": 3,
+      "film": "Аватар",
+      "ticketPrice": 600,
+      "is3d": true,
+      "hall": {
+        "number": 2,
+        "seats": 150
+      },
+      "times": ["19:00"]
+    }
+  ],
+  "total": 3
+}
